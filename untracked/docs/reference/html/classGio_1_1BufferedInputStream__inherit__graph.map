@@ -1,0 +1,15 @@
+<map id="Gio::BufferedInputStream" name="Gio::BufferedInputStream">
+<area shape="rect" id="Node000001" title="The buffered input stream implements FilterInputStream and provides for buffered reads." alt="" coords="5,372,192,397"/>
+<area shape="rect" id="Node000007" href="$classGio_1_1DataInputStream.html" title="An implementation of BufferedInputStream that allows for high&#45;level data manipulation of arbitrary da..." alt="" coords="17,445,180,471"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="101,411,101,445,96,445,96,411"/>
+<area shape="rect" id="Node000002" href="$classGio_1_1FilterInputStream.html" title="Filter Input Stream." alt="" coords="16,299,181,324"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="101,338,101,372,96,372,96,338"/>
+<area shape="rect" id="Node000003" href="$classGio_1_1InputStream.html" title="Base class for implementing streaming input." alt="" coords="33,225,165,251"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="101,264,101,299,96,299,96,264"/>
+<area shape="rect" id="Node000004" href="$classGlib_1_1Object.html" title=" " alt="" coords="49,152,148,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="101,191,101,225,96,225,96,191"/>
+<area shape="rect" id="Node000005" href="$classGlib_1_1ObjectBase.html" title="Glib::ObjectBase is a common base class for Objects and Interfaces." alt="" coords="33,79,164,104"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="101,118,101,152,96,152,96,118"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="41,5,157,31"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="101,44,101,79,96,79,96,44"/>
+</map>

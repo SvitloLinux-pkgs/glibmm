@@ -1,0 +1,13 @@
+<map id="Gio::MenuModel" name="Gio::MenuModel">
+<area shape="rect" id="Node000001" title="MenuModel &#45; An abstract class representing the contents of a menu." alt="" coords="103,225,231,251"/>
+<area shape="rect" id="Node000005" href="$classGio_1_1DBus_1_1MenuModel.html" title="MenuModel &#45; A D&#45;Bus Gio::MenuModel implementation." alt="" coords="5,299,176,324"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="146,262,105,300,101,296,143,258"/>
+<area shape="rect" id="Node000006" href="$classGio_1_1Menu.html" title="A simple implementation of MenuModel." alt="" coords="200,299,288,324"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="191,258,233,296,230,300,187,262"/>
+<area shape="rect" id="Node000002" href="$classGlib_1_1Object.html" title=" " alt="" coords="117,152,216,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="169,191,169,225,164,225,164,191"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1ObjectBase.html" title="Glib::ObjectBase is a common base class for Objects and Interfaces." alt="" coords="101,79,232,104"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="169,118,169,152,164,152,164,118"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="109,5,225,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="169,44,169,79,164,79,164,44"/>
+</map>

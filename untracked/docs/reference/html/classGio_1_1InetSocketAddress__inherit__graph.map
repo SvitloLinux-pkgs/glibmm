@@ -1,0 +1,18 @@
+<map id="Gio::InetSocketAddress" name="Gio::InetSocketAddress">
+<area shape="rect" id="Node000001" title="Internet SocketAddress." alt="" coords="49,372,221,397"/>
+<area shape="rect" id="Node000008" href="$classGio_1_1ProxyAddress.html" title="ProxyAddress &#45; An internet address with proxy information." alt="" coords="64,445,205,471"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="137,411,137,445,132,445,132,411"/>
+<area shape="rect" id="Node000002" href="$classGio_1_1SocketAddress.html" title="Abstract base class representing endpoints for socket communication." alt="" coords="61,299,208,324"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="137,338,137,372,132,372,132,338"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1Object.html" title=" " alt="" coords="5,225,104,251"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="79,258,123,296,120,300,76,262"/>
+<area shape="rect" id="Node000004" href="$classGlib_1_1ObjectBase.html" title="Glib::ObjectBase is a common base class for Objects and Interfaces." alt="" coords="69,79,200,104"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="124,118,63,226,59,224,119,115"/>
+<area shape="rect" id="Node000007" href="$classGlib_1_1Interface.html" title=" " alt="" coords="141,152,256,177"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="156,113,190,150,186,154,152,116"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="77,5,193,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="137,44,137,79,132,79,132,44"/>
+<area shape="rect" id="Node000006" href="$classGio_1_1SocketConnectable.html" title="Interface for potential socket endpoints." alt="" coords="128,225,304,251"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="194,262,150,300,146,296,191,258"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="207,190,216,225,211,226,202,191"/>
+</map>

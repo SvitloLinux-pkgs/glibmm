@@ -1,0 +1,13 @@
+<map id="Gio::ActionMap" name="Gio::ActionMap">
+<area shape="rect" id="Node000001" title="ActionMap &#45; Interface for action containers." alt="" coords="95,225,217,251"/>
+<area shape="rect" id="Node000005" href="$classGio_1_1Application.html" title="Application &#45; Core application class." alt="" coords="5,299,131,324"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="133,261,84,301,81,296,130,257"/>
+<area shape="rect" id="Node000006" href="$classGio_1_1SimpleActionGroup.html" title="SimpleActionGroup &#45; A simple ActionGroup implementation." alt="" coords="155,299,333,324"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="182,257,231,296,228,301,179,261"/>
+<area shape="rect" id="Node000002" href="$classGlib_1_1Interface.html" title=" " alt="" coords="99,152,213,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,191,159,225,153,225,153,191"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1ObjectBase.html" title="Glib::ObjectBase is a common base class for Objects and Interfaces." alt="" coords="91,79,221,104"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="159,118,159,152,153,152,153,118"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="98,5,214,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="159,44,159,79,153,79,153,44"/>
+</map>

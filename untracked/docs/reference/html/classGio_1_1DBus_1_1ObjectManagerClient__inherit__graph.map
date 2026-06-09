@@ -1,0 +1,20 @@
+<map id="Gio::DBus::ObjectManagerClient" name="Gio::DBus::ObjectManagerClient">
+<area shape="rect" id="Node000001" title="Client&#45;side object manager." alt="" coords="67,299,261,339"/>
+<area shape="rect" id="Node000002" href="$classGlib_1_1Object.html" title=" " alt="" coords="5,152,104,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="40,190,28,220,27,235,32,249,44,264,58,277,93,296,90,301,55,281,40,268,27,252,22,236,23,219,35,188"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1ObjectBase.html" title="Glib::ObjectBase is a common base class for Objects and Interfaces." alt="" coords="55,79,185,104"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="102,116,67,154,63,150,98,113"/>
+<area shape="rect" id="Node000006" href="$classGlib_1_1Interface.html" title=" " alt="" coords="153,152,268,177"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="147,110,197,150,194,154,144,115"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="62,5,178,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="123,44,123,79,117,79,117,44"/>
+<area shape="rect" id="Node000005" href="$classGio_1_1Initable.html" title="Failable object initialization interface." alt="" coords="41,225,143,251"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="114,259,149,297,145,300,110,263"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="181,187,113,227,110,223,178,182"/>
+<area shape="rect" id="Node000007" href="$classGio_1_1AsyncInitable.html" title="AsyncInitable &#45; Asynchronously failable object initialization interface." alt="" coords="167,225,307,251"/>
+<area shape="poly" id="edge8_Node000007_Node000006" title=" " alt="" coords="222,189,236,224,231,226,217,191"/>
+<area shape="rect" id="Node000008" href="$classGio_1_1DBus_1_1ObjectManager.html" title="Base type for D&#45;Bus object managers." alt="" coords="331,225,525,251"/>
+<area shape="poly" id="edge10_Node000008_Node000006" title=" " alt="" coords="259,179,394,223,392,228,258,184"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="219,263,184,300,180,297,215,259"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="377,257,228,301,227,296,376,252"/>
+</map>

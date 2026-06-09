@@ -1,0 +1,11 @@
+<map id="Gio::RemoteActionGroup" name="Gio::RemoteActionGroup">
+<area shape="rect" id="Node000001" title="RemoteActionGroup &#45; a ActionGroup that interacts with other processes." alt="" coords="5,225,188,251"/>
+<area shape="rect" id="Node000005" href="$classGio_1_1DBus_1_1ActionGroup.html" title="ActionGroup &#45; A D&#45;Bus Gio::ActionGroup implementation." alt="" coords="9,299,184,324"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="99,264,99,299,94,299,94,264"/>
+<area shape="rect" id="Node000002" href="$classGlib_1_1Interface.html" title=" " alt="" coords="39,152,154,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,191,99,225,94,225,94,191"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1ObjectBase.html" title="Glib::ObjectBase is a common base class for Objects and Interfaces." alt="" coords="31,79,162,104"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="99,118,99,152,94,152,94,118"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="39,5,155,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="99,44,99,79,94,79,94,44"/>
+</map>

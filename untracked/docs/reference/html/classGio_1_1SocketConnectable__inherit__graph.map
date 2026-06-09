@@ -1,0 +1,21 @@
+<map id="Gio::SocketConnectable" name="Gio::SocketConnectable">
+<area shape="rect" id="Node000001" title="Interface for potential socket endpoints." alt="" coords="178,225,354,251"/>
+<area shape="rect" id="Node000005" href="$classGio_1_1NetworkAddress.html" title="A SocketConnectable for resolving hostnames." alt="" coords="5,299,164,324"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="225,258,115,301,113,296,223,253"/>
+<area shape="rect" id="Node000006" href="$classGio_1_1NetworkService.html" title="A GSocketConnectable for resolving SRV records." alt="" coords="189,299,343,324"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="269,264,269,299,263,299,263,264"/>
+<area shape="rect" id="Node000007" href="$classGio_1_1SocketAddress.html" title="Abstract base class representing endpoints for socket communication." alt="" coords="367,299,514,324"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="308,253,413,296,411,301,306,258"/>
+<area shape="rect" id="Node000002" href="$classGlib_1_1Interface.html" title=" " alt="" coords="209,152,323,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="269,191,269,225,263,225,263,191"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1ObjectBase.html" title="Glib::ObjectBase is a common base class for Objects and Interfaces." alt="" coords="201,79,331,104"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="269,118,269,152,263,152,263,118"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="208,5,324,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="269,44,269,79,263,79,263,44"/>
+<area shape="rect" id="Node000008" href="$classGio_1_1InetSocketAddress.html" title="Internet SocketAddress." alt="" coords="255,372,427,397"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="415,334,359,374,355,370,412,330"/>
+<area shape="rect" id="Node000010" href="$classGio_1_1UnixSocketAddress.html" title="UnixSocketAddress &#45; UNIX SocketAddress." alt="" coords="451,372,628,397"/>
+<area shape="poly" id="edge9_Node000007_Node000010" title=" " alt="" coords="469,330,525,370,522,374,466,334"/>
+<area shape="rect" id="Node000009" href="$classGio_1_1ProxyAddress.html" title="ProxyAddress &#45; An internet address with proxy information." alt="" coords="270,445,411,471"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="343,411,343,445,338,445,338,411"/>
+</map>

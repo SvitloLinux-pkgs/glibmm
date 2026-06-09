@@ -1,0 +1,14 @@
+<map id="Gio::DBus::ObjectProxy" name="Gio::DBus::ObjectProxy">
+<area shape="rect" id="Node000001" title="Client&#45;side D&#45;Bus object." alt="" coords="39,299,212,324"/>
+<area shape="rect" id="Node000002" href="$classGlib_1_1Object.html" title=" " alt="" coords="5,225,104,251"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="78,259,116,297,112,300,74,263"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1ObjectBase.html" title="Glib::ObjectBase is a common base class for Objects and Interfaces." alt="" coords="59,79,189,104"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="115,118,63,226,58,224,110,116"/>
+<area shape="rect" id="Node000006" href="$classGlib_1_1Interface.html" title=" " alt="" coords="127,152,241,177"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="145,113,176,150,172,154,141,116"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="66,5,182,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="127,44,127,79,121,79,121,44"/>
+<area shape="rect" id="Node000005" href="$classGio_1_1DBus_1_1Object.html" title="Object &#45; Base type for D&#45;Bus objects." alt="" coords="128,225,264,251"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="177,263,139,300,135,297,173,259"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="191,191,197,225,191,226,186,192"/>
+</map>

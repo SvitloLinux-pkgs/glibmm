@@ -1,0 +1,53 @@
+<map id="Glib::VariantBase" name="Glib::VariantBase">
+<area shape="rect" id="Node000001" title="This is the base class for all Variant types." alt="" coords="5,277,140,303"/>
+<area shape="rect" id="Node000002" href="$classGlib_1_1Variant.html" title="Template class used for the specialization of the Variant&lt;&gt; classes." alt="" coords="217,5,357,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,263,87,215,108,155,140,93,161,64,186,40,215,24,217,29,190,44,165,68,145,96,113,157,92,216,81,264"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1Variant_3_01bool_01_4.html" title="Specialization of Glib::Variant containing a bool type." alt="" coords="207,55,367,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="79,263,93,224,115,177,146,130,186,89,206,78,209,82,190,93,150,133,120,180,98,226,84,265"/>
+<area shape="rect" id="Node000004" href="$classGlib_1_1Variant_3_01double_01_4.html" title="Specialization of Glib::Variant containing a double type." alt="" coords="199,104,375,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="84,264,123,200,152,167,187,138,210,127,212,132,189,143,156,171,128,204,88,266"/>
+<area shape="rect" id="Node000005" href="$classGlib_1_1Variant_3_01gint16_01_4.html" title="Specialization of Glib::Variant containing a gint16 type." alt="" coords="200,153,373,179"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="92,265,133,225,159,205,187,188,215,176,217,181,189,192,162,209,137,229,96,269"/>
+<area shape="rect" id="Node000006" href="$classGlib_1_1Variant_3_01gint32_01_4.html" title="Specialization of Glib::Variant containing a gint32 type." alt="" coords="200,203,373,228"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="110,269,187,237,226,225,227,231,189,242,112,274"/>
+<area shape="rect" id="Node000007" href="$classGlib_1_1Variant_3_01gint64_01_4.html" title="Specialization of Glib::Variant containing a gint64 type." alt="" coords="200,252,373,277"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="154,278,200,272,200,278,154,283"/>
+<area shape="rect" id="Node000008" href="$classGlib_1_1Variant_3_01guint16_01_4.html" title="Specialization of Glib::Variant containing a guint16 type." alt="" coords="196,301,377,327"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="154,296,196,301,195,306,153,302"/>
+<area shape="rect" id="Node000009" href="$classGlib_1_1Variant_3_01guint32_01_4.html" title="Specialization of Glib::Variant containing a guint32 type." alt="" coords="196,351,377,376"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="115,306,189,335,232,348,230,353,187,341,113,311"/>
+<area shape="rect" id="Node000010" href="$classGlib_1_1Variant_3_01guint64_01_4.html" title="Specialization of Glib::Variant containing a guint64 type." alt="" coords="196,400,377,425"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="96,311,137,349,189,385,220,397,218,402,187,390,134,353,93,315"/>
+<area shape="rect" id="Node000011" href="$classGlib_1_1Variant_3_01unsigned_01char_01_4.html" title="Specialization of Glib::Variant containing a unsigned char type." alt="" coords="199,450,375,490"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="89,313,129,374,157,407,190,434,213,448,210,452,186,439,154,410,125,377,85,316"/>
+<area shape="rect" id="Node000012" href="$classGlib_1_1VariantContainerBase.html" title="The base class for multiple&#45;item Variants, such as Variants containing tuples or arrays,..." alt="" coords="188,515,385,540"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="83,315,97,356,118,406,149,457,168,480,190,500,211,512,209,517,186,504,164,484,145,460,114,409,92,358,78,317"/>
+<area shape="rect" id="Node000022" href="$classGlib_1_1VariantStringBase.html" title="Base class from which string variant classes derive." alt="" coords="201,879,373,904"/>
+<area shape="poly" id="edge21_Node000001_Node000022" title=" " alt="" coords="86,315,283,878,278,879,81,317"/>
+<area shape="rect" id="Node000013" href="$classGlib_1_1Variant_3_01Variant_3_01T_01_4_01_4.html" title="Specialization of Variant containing a Variant&lt;T&gt;." alt="" coords="457,229,620,269"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="378,505,383,500,402,474,410,447,411,420,407,392,404,364,404,336,412,307,431,279,456,261,459,266,435,283,417,310,410,337,409,364,413,392,416,419,415,448,407,476,387,504,382,509"/>
+<area shape="rect" id="Node000014" href="$classGlib_1_1Variant_3_01VariantBase_01_4.html" title="Specialization of Variant containing a VariantBase." alt="" coords="433,293,644,319"/>
+<area shape="poly" id="edge13_Node000012_Node000014" title=" " alt="" coords="377,505,383,500,399,480,406,459,407,416,407,373,415,351,431,329,450,317,453,321,435,333,420,353,412,374,412,417,411,460,404,482,387,504,381,509"/>
+<area shape="rect" id="Node000015" href="$classGlib_1_1Variant_3_01std_1_1map_3_01K_00_01V_01_4_01_4.html" title="Specialization of Variant containing a dictionary (a map of (key, value) elements)." alt="" coords="470,343,607,383"/>
+<area shape="poly" id="edge14_Node000012_Node000015" title=" " alt="" coords="375,506,384,500,395,488,402,475,407,448,412,421,420,407,432,393,449,381,469,373,471,377,452,386,435,397,424,410,417,423,412,450,407,477,399,491,387,504,378,510"/>
+<area shape="rect" id="Node000016" title=" " alt="" coords="470,407,607,447"/>
+<area shape="poly" id="edge15_Node000012_Node000016" title=" " alt="" coords="366,508,384,500,398,490,407,479,417,468,432,457,468,441,471,446,435,462,421,472,411,483,402,494,387,504,369,513"/>
+<area shape="rect" id="Node000017" href="$classGlib_1_1Variant_3_01std_1_1tuple_3_01Types_8_8_8_01_4_01_4.html" title="Specialization of Variant containing a tuple." alt="" coords="460,471,617,511"/>
+<area shape="poly" id="edge16_Node000012_Node000017" title=" " alt="" coords="389,510,459,500,460,505,390,515"/>
+<area shape="rect" id="Node000018" href="$classGlib_1_1Variant_3_01std_1_1vector_3_01Glib_1_1DBusObjectPathString_01_4_01_4.html" title="Specialization of Variant containing an array of D&#45;Bus object paths." alt="" coords="441,536,637,591"/>
+<area shape="poly" id="edge17_Node000012_Node000018" title=" " alt="" coords="390,539,441,547,440,552,389,545"/>
+<area shape="rect" id="Node000019" href="$classGlib_1_1Variant_3_01std_1_1vector_3_01Glib_1_1ustring_01_4_01_4.html" title="Specialization of Variant containing an array of UTF&#45;8 capable strings." alt="" coords="441,615,636,655"/>
+<area shape="poly" id="edge18_Node000012_Node000019" title=" " alt="" coords="323,544,375,572,434,600,470,613,468,618,432,604,373,577,321,549"/>
+<area shape="rect" id="Node000020" href="$classGlib_1_1Variant_3_01std_1_1vector_3_01T_01_4_01_4.html" title="Specialization of Variant containing an array of items." alt="" coords="470,679,607,719"/>
+<area shape="poly" id="edge19_Node000012_Node000020" title=" " alt="" coords="308,549,361,607,396,638,435,665,471,681,469,686,432,670,393,642,358,611,304,553"/>
+<area shape="rect" id="Node000021" href="$classGlib_1_1Variant_3_01std_1_1vector_3_01std_1_1string_01_4_01_4.html" title="Specialization of Variant containing an array of non&#45;UTF&#45;8 strings (byte string arrays)." alt="" coords="448,743,629,783"/>
+<area shape="poly" id="edge20_Node000012_Node000021" title=" " alt="" coords="301,551,322,590,351,638,389,687,435,729,455,741,452,745,432,733,385,691,347,641,317,593,297,554"/>
+<area shape="rect" id="Node000023" href="$classGlib_1_1Variant_3_01Glib_1_1DBusObjectPathString_01_4.html" title="Specialization of Variant containing a Glib::DBusObjectPathString, for variants of type object path." alt="" coords="445,807,632,847"/>
+<area shape="poly" id="edge22_Node000022_Node000023" title=" " alt="" coords="350,873,458,845,460,850,352,878"/>
+<area shape="rect" id="Node000024" href="$classGlib_1_1Variant_3_01Glib_1_1DBusSignatureString_01_4.html" title="Specialization of Variant containing a Glib::DBusSignatureString, for variants of type signature." alt="" coords="449,871,628,911"/>
+<area shape="poly" id="edge23_Node000022_Node000024" title=" " alt="" coords="386,889,449,889,449,894,386,894"/>
+<area shape="rect" id="Node000025" href="$classGlib_1_1Variant_3_01Glib_1_1ustring_01_4.html" title="Specialization of Variant containing a Glib::ustring, for variants of type string,..." alt="" coords="467,935,610,975"/>
+<area shape="poly" id="edge24_Node000022_Node000025" title=" " alt="" coords="352,905,468,935,467,940,350,910"/>
+<area shape="rect" id="Node000026" href="$classGlib_1_1Variant_3_01std_1_1string_01_4.html" title="Specialization of Variant containing a std::string, for variants of type bytestring,..." alt="" coords="470,999,607,1039"/>
+<area shape="poly" id="edge25_Node000022_Node000026" title=" " alt="" coords="317,910,370,948,434,985,471,999,469,1004,432,990,367,952,313,915"/>
+</map>

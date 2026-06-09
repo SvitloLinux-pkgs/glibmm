@@ -1,0 +1,13 @@
+<map id="Glib::SignalProxyBase" name="Glib::SignalProxyBase">
+<area shape="rect" id="Node000001" title=" " alt="" coords="226,5,391,31"/>
+<area shape="rect" id="Node000002" href="$classGlib_1_1SignalProxyDetailed.html" title="The SignalProxy provides an API similar to sigc::signal that can be used to connect sigc::slots to gl..." alt="" coords="5,79,193,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="263,38,134,81,132,76,261,33"/>
+<area shape="rect" id="Node000004" href="$classGlib_1_1SignalProxyNormal.html" title="The SignalProxy provides an API similar to sigc::signal that can be used to connect sigc::slots to gl..." alt="" coords="218,79,399,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="311,44,311,79,306,79,306,44"/>
+<area shape="rect" id="Node000006" href="$classGlib_1_1SignalProxyProperty.html" title="Use the connect() method, with sigc::ptr_fun() or sigc::mem_fun() to connect signals to signal handle..." alt="" coords="424,79,612,104"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="356,33,485,76,483,81,355,38"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1SignalProxyDetailedAnyType.html" title="Proxy for signals with any number of arguments and possibly a detailed name." alt="" coords="5,152,193,192"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="102,118,102,152,97,152,97,118"/>
+<area shape="rect" id="Node000005" href="$classGlib_1_1SignalProxy.html" title="Proxy for signals with any number of arguments." alt="" coords="237,152,381,192"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="311,118,311,152,306,152,306,118"/>
+</map>

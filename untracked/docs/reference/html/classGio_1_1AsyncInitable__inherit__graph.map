@@ -1,0 +1,15 @@
+<map id="Gio::AsyncInitable" name="Gio::AsyncInitable">
+<area shape="rect" id="Node000001" title="AsyncInitable &#45; Asynchronously failable object initialization interface." alt="" coords="223,225,363,251"/>
+<area shape="rect" id="Node000005" href="$classGio_1_1DBus_1_1Connection.html" title="A D&#45;Bus Connection." alt="" coords="5,306,172,331"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="251,258,119,308,117,303,249,253"/>
+<area shape="rect" id="Node000006" href="$classGio_1_1DBus_1_1ObjectManagerClient.html" title="Client&#45;side object manager." alt="" coords="196,299,389,339"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="295,264,295,299,290,299,290,264"/>
+<area shape="rect" id="Node000007" href="$classGio_1_1DBus_1_1Proxy.html" title="A client&#45;side proxy." alt="" coords="414,306,545,331"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="333,253,453,304,451,308,331,258"/>
+<area shape="rect" id="Node000002" href="$classGlib_1_1Interface.html" title=" " alt="" coords="235,152,350,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="295,191,295,225,290,225,290,191"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1ObjectBase.html" title="Glib::ObjectBase is a common base class for Objects and Interfaces." alt="" coords="227,79,358,104"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="295,118,295,152,290,152,290,118"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="235,5,351,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="295,44,295,79,290,79,290,44"/>
+</map>

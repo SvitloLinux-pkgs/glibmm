@@ -1,0 +1,73 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$classGlib_1_1ValueBase.html" title=" " alt="" coords="5,487,129,512"/>
+<area shape="rect" id="Node000001" href="$classGlib_1_1Value_3_01bool_01_4.html" title=" " alt="" coords="193,5,344,31"/>
+<area shape="poly" id="edge39_Node000000_Node000001" title=" " alt="" coords="69,473,81,377,102,248,117,182,134,123,153,74,175,40,192,28,195,32,179,44,158,76,139,124,122,183,108,249,86,378,74,473"/>
+<area shape="rect" id="Node000002" href="$classGlib_1_1Value_3_01char_01_4.html" title=" " alt="" coords="193,55,344,80"/>
+<area shape="poly" id="edge40_Node000000_Node000002" title=" " alt="" coords="70,472,83,386,106,271,137,162,155,119,175,89,191,78,195,82,179,93,160,121,142,164,111,273,88,387,75,473"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1Value_3_01double_01_4.html" title=" " alt="" coords="185,104,352,129"/>
+<area shape="poly" id="edge41_Node000000_Node000003" title=" " alt="" coords="66,473,70,406,85,316,99,268,118,221,143,177,176,139,192,127,195,132,179,143,147,180,122,224,104,270,90,317,75,406,71,473"/>
+<area shape="rect" id="Node000004" href="$classGlib_1_1Value_3_01float_01_4.html" title=" " alt="" coords="193,153,344,179"/>
+<area shape="poly" id="edge42_Node000000_Node000004" title=" " alt="" coords="67,473,74,414,91,338,105,297,123,257,147,220,176,188,192,177,195,181,179,192,151,224,128,260,110,299,96,339,79,415,73,473"/>
+<area shape="rect" id="Node000005" href="$classGlib_1_1Value_3_01int_01_4.html" title=" " alt="" coords="199,203,338,228"/>
+<area shape="poly" id="edge43_Node000000_Node000005" title=" " alt="" coords="69,472,79,422,98,359,129,294,150,264,176,237,198,224,200,229,179,241,155,267,134,296,103,361,84,424,75,473"/>
+<area shape="rect" id="Node000006" href="$classGlib_1_1Value_3_01long_01_4.html" title=" " alt="" coords="193,252,344,277"/>
+<area shape="poly" id="edge44_Node000000_Node000006" title=" " alt="" coords="72,473,85,432,105,381,135,330,154,307,176,287,195,275,198,280,179,291,158,311,140,333,110,384,90,433,77,474"/>
+<area shape="rect" id="Node000007" href="$classGlib_1_1Value_3_01long_01long_01_4.html" title=" " alt="" coords="177,301,360,327"/>
+<area shape="poly" id="edge45_Node000000_Node000007" title=" " alt="" coords="77,472,114,405,142,368,176,337,200,324,203,329,179,342,146,372,118,408,82,475"/>
+<area shape="rect" id="Node000008" href="$classGlib_1_1Value_3_01signed_01char_01_4.html" title=" " alt="" coords="193,351,344,391"/>
+<area shape="poly" id="edge46_Node000000_Node000008" title=" " alt="" coords="88,474,127,437,176,401,200,389,203,394,179,406,130,441,92,478"/>
+<area shape="rect" id="Node000009" href="$classGlib_1_1Value_3_01unsigned_01char_01_4.html" title=" " alt="" coords="185,415,352,455"/>
+<area shape="poly" id="edge47_Node000000_Node000009" title=" " alt="" coords="120,480,204,453,206,458,122,485"/>
+<area shape="rect" id="Node000010" href="$classGlib_1_1Value_3_01unsigned_01int_01_4.html" title=" " alt="" coords="185,479,352,519"/>
+<area shape="poly" id="edge48_Node000000_Node000010" title=" " alt="" coords="143,497,185,497,185,502,143,502"/>
+<area shape="rect" id="Node000011" href="$classGlib_1_1Value_3_01unsigned_01long_01_4.html" title=" " alt="" coords="185,543,352,583"/>
+<area shape="poly" id="edge49_Node000000_Node000011" title=" " alt="" coords="122,514,206,541,204,546,120,519"/>
+<area shape="rect" id="Node000012" href="$classGlib_1_1Value_3_01unsigned_01long_01long_01_4.html" title=" " alt="" coords="185,607,352,647"/>
+<area shape="poly" id="edge50_Node000000_Node000012" title=" " alt="" coords="92,520,130,557,179,593,203,605,200,610,176,598,127,561,88,524"/>
+<area shape="rect" id="Node000013" href="$classGlib_1_1Value_3_01void_01_5_01_4.html" title=" " alt="" coords="188,672,349,697"/>
+<area shape="poly" id="edge51_Node000000_Node000013" title=" " alt="" coords="82,524,118,591,146,627,179,657,203,670,200,674,176,662,142,630,114,594,77,526"/>
+<area shape="rect" id="Node000014" href="$classGlib_1_1ValueBase__Boxed.html" title=" " alt="" coords="183,721,354,747"/>
+<area shape="poly" id="edge52_Node000000_Node000014" title=" " alt="" coords="78,525,90,565,111,614,140,664,158,687,179,707,200,719,197,723,176,711,154,691,136,667,106,617,85,567,72,526"/>
+<area shape="rect" id="Node000020" href="$classGlib_1_1ValueBase__Enum.html" title=" " alt="" coords="185,771,353,796"/>
+<area shape="poly" id="edge58_Node000000_Node000020" title=" " alt="" coords="75,525,85,575,104,637,134,701,155,730,179,756,199,768,196,773,176,760,151,734,130,704,99,639,79,576,70,526"/>
+<area shape="rect" id="Node000022" href="$classGlib_1_1ValueBase__Flags.html" title=" " alt="" coords="185,820,352,845"/>
+<area shape="poly" id="edge60_Node000000_Node000022" title=" " alt="" coords="73,525,80,583,97,659,111,699,129,738,151,774,179,805,197,818,195,822,176,809,147,777,124,740,106,701,92,660,74,584,67,526"/>
+<area shape="rect" id="Node000024" href="$classGlib_1_1ValueBase__Object.html" title=" " alt="" coords="182,973,355,999"/>
+<area shape="poly" id="edge62_Node000000_Node000024" title=" " alt="" coords="76,525,111,669,141,763,180,855,221,922,259,972,254,975,216,925,175,858,136,765,106,671,71,526"/>
+<area shape="rect" id="Node000032" href="$classGlib_1_1ValueBase__String.html" title=" " alt="" coords="184,1127,353,1152"/>
+<area shape="poly" id="edge70_Node000000_Node000032" title=" " alt="" coords="73,526,82,609,101,731,132,871,154,941,180,1009,198,1044,219,1076,258,1125,254,1128,215,1079,193,1046,175,1011,149,943,127,872,95,732,77,610,68,526"/>
+<area shape="rect" id="Node000035" href="$classGlib_1_1ValueBase__Variant.html" title=" " alt="" coords="180,1176,357,1201"/>
+<area shape="poly" id="edge73_Node000000_Node000035" title=" " alt="" coords="72,526,78,659,95,850,109,948,127,1038,150,1112,164,1140,179,1161,195,1174,192,1178,175,1165,160,1143,146,1114,122,1039,103,949,90,851,73,660,67,526"/>
+<area shape="rect" id="Node000015" href="$classGlib_1_1Value.html" title="Generic value implementation for custom types." alt="" coords="451,493,582,519"/>
+<area shape="poly" id="edge53_Node000014_Node000015" title=" " alt="" coords="352,712,358,707,374,685,381,664,381,620,380,597,381,574,389,552,406,529,427,515,450,507,452,512,429,520,410,533,394,554,386,575,385,597,386,619,386,665,379,688,362,710,356,716"/>
+<area shape="rect" id="Node000016" href="$classGlib_1_1Value_3_01std_1_1vector_3_01Glib_1_1ustring_01_4_01_4.html" title="Specialization for vectors of UTF&#45;8 strings." alt="" coords="429,543,605,583"/>
+<area shape="poly" id="edge54_Node000014_Node000016" title=" " alt="" coords="351,712,358,707,370,693,377,680,381,652,387,623,394,608,406,593,427,579,430,584,410,597,398,611,392,624,387,653,382,682,374,696,362,711,354,717"/>
+<area shape="rect" id="Node000017" href="$classGlib_1_1Value_3_01std_1_1vector_3_01std_1_1string_01_4_01_4.html" title="Specialization for vectors of strings." alt="" coords="429,607,605,647"/>
+<area shape="poly" id="edge55_Node000014_Node000017" title=" " alt="" coords="343,714,359,706,373,695,382,683,391,670,407,657,431,645,433,650,409,662,395,673,386,686,377,698,361,711,346,719"/>
+<area shape="rect" id="Node000018" href="$classGlib_1_1Value__Boxed.html" title=" " alt="" coords="428,672,605,697"/>
+<area shape="poly" id="edge56_Node000014_Node000018" title=" " alt="" coords="346,716,451,695,452,700,347,721"/>
+<area shape="rect" id="Node000019" href="$classGlib_1_1Value__RefPtrBoxed.html" title=" " alt="" coords="408,721,625,747"/>
+<area shape="poly" id="edge57_Node000014_Node000019" title=" " alt="" coords="368,731,408,731,408,737,368,737"/>
+<area shape="rect" id="Node000021" href="$classGlib_1_1Value__Enum.html" title="Base class of Glib::Value&lt;T&gt; specializations for enum types." alt="" coords="429,771,604,796"/>
+<area shape="poly" id="edge59_Node000020_Node000021" title=" " alt="" coords="366,781,429,781,429,786,366,786"/>
+<area shape="rect" id="Node000023" href="$classGlib_1_1Value__Flags.html" title="Base class of Glib::Value&lt;T&gt; specializations for flags types." alt="" coords="431,820,603,845"/>
+<area shape="poly" id="edge61_Node000022_Node000023" title=" " alt="" coords="366,830,430,830,430,835,366,835"/>
+<area shape="rect" id="Node000025" href="$classGlib_1_1Value__Pointer.html" title=" " alt="" coords="444,870,589,910"/>
+<area shape="poly" id="edge63_Node000024_Node000025" title=" " alt="" coords="306,965,407,920,443,907,445,912,409,924,308,969"/>
+<area shape="rect" id="Node000027" href="$classGlib_1_1Value__Pointer.html" title=" " alt="" coords="444,934,589,974"/>
+<area shape="poly" id="edge65_Node000024_Node000027" title=" " alt="" coords="369,970,444,961,444,966,369,976"/>
+<area shape="rect" id="Node000029" href="$classGlib_1_1Value_3_01Glib_1_1RefPtr_3_01T_01_4_01_4.html" title="Partial specialization for RefPtr&lt;&gt; to Glib::Object." alt="" coords="446,998,587,1038"/>
+<area shape="poly" id="edge67_Node000024_Node000029" title=" " alt="" coords="369,996,446,1006,446,1012,368,1002"/>
+<area shape="rect" id="Node000030" href="$classGlib_1_1Value_3_01Glib_1_1RefPtr_3_01const_01T_01_4_01_4.html" title="Partial specialization for RefPtr&lt;&gt; to const Glib::Object." alt="" coords="439,1062,594,1102"/>
+<area shape="poly" id="edge68_Node000024_Node000030" title=" " alt="" coords="308,1003,409,1048,444,1059,442,1064,407,1052,306,1007"/>
+<area shape="rect" id="Node000031" href="$classGlib_1_1Value__Pointer.html" title=" " alt="" coords="444,1126,589,1166"/>
+<area shape="poly" id="edge69_Node000024_Node000031" title=" " alt="" coords="291,1007,341,1060,374,1088,409,1112,445,1127,443,1132,407,1116,371,1092,338,1064,287,1011"/>
+<area shape="rect" id="Node000026" href="$classGlib_1_1Value_3_01T_01_5_01_4.html" title="Specialization for pointers to instances of any type." alt="" coords="674,877,815,903"/>
+<area shape="poly" id="edge64_Node000025_Node000026" title=" " alt="" coords="603,887,674,887,674,893,603,893"/>
+<area shape="rect" id="Node000028" href="$classGlib_1_1Value_3_01const_01T_01_5_01_4.html" title="Specialization for pointers to const instances of any type." alt="" coords="673,934,816,974"/>
+<area shape="poly" id="edge66_Node000027_Node000028" title=" " alt="" coords="603,951,673,951,673,957,603,957"/>
+<area shape="rect" id="Node000033" href="$classGlib_1_1Value_3_01Glib_1_1ustring_01_4.html" title="Specialization for UTF&#45;8 strings." alt="" coords="446,1190,587,1230"/>
+<area shape="poly" id="edge71_Node000032_Node000033" title=" " alt="" coords="333,1153,361,1161,409,1175,449,1187,447,1192,407,1181,359,1166,332,1158"/>
+<area shape="rect" id="Node000034" href="$classGlib_1_1Value_3_01std_1_1string_01_4.html" title="Specialization for strings." alt="" coords="423,1255,610,1280"/>
+<area shape="poly" id="edge72_Node000032_Node000034" title=" " alt="" coords="354,1156,362,1161,379,1181,386,1202,393,1222,410,1240,433,1252,430,1257,406,1244,389,1224,381,1204,374,1184,358,1165,351,1160"/>
+</map>

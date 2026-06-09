@@ -1,0 +1,18 @@
+<map id="Gio::ConverterInputStream" name="Gio::ConverterInputStream">
+<area shape="rect" id="Node000001" title="ConverterInputstream &#45; Converter Input Stream." alt="" coords="89,372,285,397"/>
+<area shape="rect" id="Node000002" href="$classGio_1_1FilterInputStream.html" title="Filter Input Stream." alt="" coords="5,299,171,324"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,330,172,370,169,374,113,334"/>
+<area shape="rect" id="Node000003" href="$classGio_1_1InputStream.html" title="Base class for implementing streaming input." alt="" coords="39,225,171,251"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="102,265,93,299,88,298,97,263"/>
+<area shape="rect" id="Node000004" href="$classGlib_1_1Object.html" title=" " alt="" coords="89,152,188,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="130,191,113,226,108,224,125,189"/>
+<area shape="rect" id="Node000005" href="$classGlib_1_1ObjectBase.html" title="Glib::ObjectBase is a common base class for Objects and Interfaces." alt="" coords="139,79,269,104"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="186,116,151,154,147,150,182,113"/>
+<area shape="rect" id="Node000008" href="$classGlib_1_1Interface.html" title=" " alt="" coords="220,152,335,177"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="228,112,267,150,264,154,224,116"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="146,5,262,31"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="207,44,207,79,201,79,201,44"/>
+<area shape="rect" id="Node000007" href="$classGio_1_1PollableInputStream.html" title="PollableInputStream &#45; Interface for pollable input streams." alt="" coords="195,299,379,324"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="261,334,205,374,201,370,258,330"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="282,191,289,298,283,299,276,192"/>
+</map>

@@ -1,0 +1,16 @@
+<map id="Gio::TlsClientConnection" name="Gio::TlsClientConnection">
+<area shape="rect" id="Node000001" title="TlsClientConnection &#45; TLS client&#45;side connection." alt="" coords="41,372,223,397"/>
+<area shape="rect" id="Node000002" href="$classGlib_1_1Interface.html" title=" " alt="" coords="5,225,120,251"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,262,129,371,124,373,72,265"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1ObjectBase.html" title="Glib::ObjectBase is a common base class for Objects and Interfaces." alt="" coords="65,79,196,104"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="122,118,71,226,66,224,117,116"/>
+<area shape="rect" id="Node000007" href="$classGlib_1_1Object.html" title=" " alt="" coords="139,152,237,177"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="151,113,181,150,177,154,146,116"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="73,5,189,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="133,44,133,79,128,79,128,44"/>
+<area shape="rect" id="Node000005" href="$classGio_1_1TlsConnection.html" title="TlsConnection &#45; TLS connection type." alt="" coords="121,299,265,324"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="176,336,144,374,140,370,172,333"/>
+<area shape="rect" id="Node000006" href="$classGio_1_1IOStream.html" title="IOStream &#45; Base class for implementing read/write streams." alt="" coords="145,225,258,251"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="201,265,197,299,192,298,196,264"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="195,191,202,225,197,226,190,192"/>
+</map>

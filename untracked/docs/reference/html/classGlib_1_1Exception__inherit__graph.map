@@ -1,0 +1,39 @@
+<map id="Glib::Exception" name="Glib::Exception">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,400,125,425"/>
+<area shape="rect" id="Node000002" href="$classGlib_1_1Error.html" title=" " alt="" coords="173,400,260,425"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="139,410,173,410,173,415,139,415"/>
+<area shape="rect" id="Node000003" href="$classGio_1_1DBus_1_1Error.html" title=" " alt="" coords="341,5,467,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="218,386,229,307,247,204,272,105,288,67,306,40,322,28,340,21,342,26,325,33,310,44,293,69,277,107,252,205,234,308,224,387"/>
+<area shape="rect" id="Node000004" href="$classGio_1_1Error.html" title="Exception class for giomm errors." alt="" coords="363,55,445,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="214,386,217,325,229,245,240,203,256,162,278,123,306,89,332,73,362,66,363,71,335,78,310,93,282,126,261,164,245,205,234,247,222,326,220,386"/>
+<area shape="rect" id="Node000005" href="$classGio_1_1ResolverError.html" title=" " alt="" coords="334,104,474,129"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="216,386,221,334,235,267,247,232,262,198,282,167,306,139,332,123,335,128,310,143,286,170,267,201,252,234,240,269,227,335,221,386"/>
+<area shape="rect" id="Node000006" href="$classGio_1_1ResourceError.html" title="Exception class for resource file handling errors." alt="" coords="333,153,475,179"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="218,386,226,343,242,289,268,235,285,210,306,188,331,174,334,178,310,192,289,213,272,238,247,291,232,344,224,387"/>
+<area shape="rect" id="Node000007" href="$classGio_1_1TlsError.html" title=" " alt="" coords="353,203,455,228"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="222,386,233,352,250,312,274,271,306,237,328,225,352,217,353,223,330,230,310,241,278,275,254,314,238,354,227,387"/>
+<area shape="rect" id="Node000008" href="$classGlib_1_1ConvertError.html" title="Exception class for charset conversion errors." alt="" coords="335,252,473,277"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="227,386,258,335,280,309,307,286,333,273,336,278,309,291,284,313,262,339,232,389"/>
+<area shape="rect" id="Node000009" href="$classGlib_1_1FileError.html" title="Exception class for file&#45;related errors." alt="" coords="349,301,459,327"/>
+<area shape="poly" id="edge8_Node000002_Node000009" title=" " alt="" coords="238,388,269,361,307,336,348,321,349,326,309,340,272,365,241,392"/>
+<area shape="rect" id="Node000010" href="$classGlib_1_1IOChannelError.html" title="Exception class for IOChannel errors." alt="" coords="327,351,481,376"/>
+<area shape="poly" id="edge9_Node000002_Node000010" title=" " alt="" coords="273,394,307,385,351,373,352,379,309,390,274,399"/>
+<area shape="rect" id="Node000011" href="$classGlib_1_1KeyFileError.html" title="Exception class for KeyFile errors." alt="" coords="337,400,471,425"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="274,410,337,410,337,415,274,415"/>
+<area shape="rect" id="Node000012" href="$classGlib_1_1MarkupError.html" title="Exception class for markup parsing errors." alt="" coords="337,449,471,475"/>
+<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="274,425,355,447,354,452,273,430"/>
+<area shape="rect" id="Node000013" href="$classGlib_1_1OptionError.html" title="Exception class for options." alt="" coords="339,499,469,524"/>
+<area shape="poly" id="edge12_Node000002_Node000013" title=" " alt="" coords="241,433,272,459,309,484,341,496,339,501,307,488,269,464,238,437"/>
+<area shape="rect" id="Node000014" href="$classGlib_1_1RegexError.html" title="Exception class for Regex" alt="" coords="340,548,468,573"/>
+<area shape="poly" id="edge13_Node000002_Node000014" title=" " alt="" coords="232,437,263,486,284,512,309,533,341,548,339,553,307,538,281,515,259,489,228,439"/>
+<area shape="rect" id="Node000015" href="$classGlib_1_1ShellError.html" title="Exception class for shell utility errors." alt="" coords="345,597,463,623"/>
+<area shape="poly" id="edge14_Node000002_Node000015" title=" " alt="" coords="227,438,238,472,255,511,279,550,310,583,326,593,345,600,344,605,324,598,306,587,274,553,250,513,233,473,222,440"/>
+<area shape="rect" id="Node000016" href="$classGlib_1_1SpawnError.html" title="Exception class for errors occuring when spawning processes." alt="" coords="339,647,469,672"/>
+<area shape="poly" id="edge15_Node000002_Node000016" title=" " alt="" coords="224,439,232,481,248,534,273,587,290,611,310,632,340,648,337,653,306,636,286,614,268,589,243,535,227,483,219,440"/>
+<area shape="rect" id="Node000017" href="$classGlib_1_1ThreadError.html" title="Exception class for thread&#45;related errors." alt="" coords="338,696,470,721"/>
+<area shape="poly" id="edge16_Node000002_Node000017" title=" " alt="" coords="222,439,227,490,241,556,252,590,267,623,286,654,310,681,339,698,336,703,306,685,282,658,262,626,247,592,236,557,222,491,216,440"/>
+<area shape="rect" id="Node000018" href="$classGlib_1_1Threads_1_1ThreadError.html" title="Exception class for thread&#45;related errors." alt="" coords="308,745,500,771"/>
+<area shape="poly" id="edge17_Node000002_Node000018" title=" " alt="" coords="220,439,222,499,234,578,245,619,261,660,283,698,310,731,327,743,324,747,306,735,278,701,257,662,240,621,229,579,217,500,215,439"/>
+<area shape="rect" id="Node000019" href="$classGlib_1_1VariantParseError.html" title="Exception class for Variant parse errors." alt="" coords="320,795,488,820"/>
+<area shape="poly" id="edge18_Node000002_Node000019" title=" " alt="" coords="224,439,234,518,252,620,278,717,293,755,310,780,327,792,324,797,306,784,288,757,273,719,247,621,229,518,218,440"/>
+</map>

@@ -1,0 +1,14 @@
+<map id="Gio::DesktopAppInfo" name="Gio::DesktopAppInfo">
+<area shape="rect" id="Node000001" title="DesktopAppInfo is an implementation of AppInfo based on desktop files." alt="" coords="39,299,195,324"/>
+<area shape="rect" id="Node000002" href="$classGlib_1_1Object.html" title=" " alt="" coords="5,225,104,251"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="76,259,109,297,105,300,72,263"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1ObjectBase.html" title="Glib::ObjectBase is a common base class for Objects and Interfaces." alt="" coords="51,79,181,104"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="108,118,62,226,57,224,103,116"/>
+<area shape="rect" id="Node000006" href="$classGlib_1_1Interface.html" title=" " alt="" coords="115,152,229,177"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="136,113,165,150,161,154,132,117"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="58,5,174,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="119,44,119,79,113,79,113,44"/>
+<area shape="rect" id="Node000005" href="$classGio_1_1AppInfo.html" title="Application information, to describe applications installed on the system, and launch them." alt="" coords="129,225,231,251"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="163,263,129,300,125,297,159,259"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="177,191,181,225,176,226,172,191"/>
+</map>

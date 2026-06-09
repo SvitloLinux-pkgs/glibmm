@@ -1,0 +1,16 @@
+<map id="Gio::FileInputStream" name="Gio::FileInputStream">
+<area shape="rect" id="Node000001" title="FileInputStream provides input streams that take their content from a file." alt="" coords="66,299,221,324"/>
+<area shape="rect" id="Node000002" href="$classGio_1_1InputStream.html" title="Base class for implementing streaming input." alt="" coords="5,225,137,251"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,259,134,297,130,300,91,263"/>
+<area shape="rect" id="Node000003" href="$classGlib_1_1Object.html" title=" " alt="" coords="29,152,127,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="78,191,75,225,70,225,73,191"/>
+<area shape="rect" id="Node000004" href="$classGlib_1_1ObjectBase.html" title="Glib::ObjectBase is a common base class for Objects and Interfaces." alt="" coords="78,79,209,104"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="125,116,91,154,87,150,121,113"/>
+<area shape="rect" id="Node000007" href="$classGlib_1_1Interface.html" title=" " alt="" coords="155,152,270,177"/>
+<area shape="poly" id="edge7_Node000007_Node000004" title=" " alt="" coords="166,112,203,150,200,154,162,116"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="85,5,201,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="146,44,146,79,141,79,141,44"/>
+<area shape="rect" id="Node000006" href="$classGio_1_1Seekable.html" title="Stream seeking interface." alt="" coords="161,225,272,251"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="197,262,157,300,153,297,193,258"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="217,191,219,225,213,225,211,191"/>
+</map>
